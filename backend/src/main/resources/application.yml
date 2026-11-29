@@ -1,0 +1,18 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: kickoff-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/kickoff}
+    username: ${DB_USER:kickoff}
+    password: ${DB_PASSWORD:kickoff_dev}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+app:
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:3000}

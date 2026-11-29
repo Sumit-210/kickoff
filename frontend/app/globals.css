@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F5F0FF; --surface: #FFFFFF; --border: #E2D5F5; --ink: #241B3D; --muted: #625477;
+  --btn: #4F46E5; --btnHover: #4338CA; --hero: #E9DFFF; --band: #D8C4F8; --deco: #A78BFA; --ok: #16A34A;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body), system-ui, sans-serif; }

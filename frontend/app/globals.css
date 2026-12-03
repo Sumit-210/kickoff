@@ -3,7 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --bg: #F5F0FF; --surface: #FFFFFF; --border: #E2D5F5; --ink: #241B3D; --muted: #625477;
-  --btn: #4F46E5; --btnHover: #4338CA; --hero: #E9DFFF; --band: #D8C4F8; --deco: #A78BFA; --ok: #16A34A;
+  --bg: #F5F0FF; --surface: #FFFFFF; --border: #E2D5F5; --border2: #CDBBEB;
+  --ink: #241B3D; --muted: #625477; --body2: #4A3E60;
+  --btn: #4F46E5; --btnHover: #4338CA; --accentText: #4F46E5; --accentSoft: #E9DFFF; --chip: #EFE7FD;
+  --hero: #E9DFFF; --band: #D8C4F8; --deco: #A78BFA; --footer: #E9DFFF;
+  --ok: #16A34A; --okBg: #DCFCE7; --okText: #166534;
 }
-body { background: var(--bg); color: var(--ink); font-family: var(--font-body), system-ui, sans-serif; }
+.dark {
+  --bg: #15141B; --surface: #1E1C27; --border: #2E2B3B; --border2: #3D3950;
+  --ink: #F1EEFA; --muted: #B4AEC6; --body2: #D2CDE0;
+  --btn: #4F46E5; --btnHover: #6359EE; --accentText: #A5A0FF; --accentSoft: #2A2740; --chip: #2A2740;
+  --hero: #1B1930; --band: #2A2740; --deco: #7C6BD6; --footer: #1B1930;
+  --ok: #4ADE80; --okBg: #14301F; --okText: #86EFAC;
+}
+body { background: var(--bg); color: var(--ink); overflow-x: hidden; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #4F46E5; outline-offset: 2px; }
